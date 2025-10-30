@@ -1,0 +1,12 @@
+<h1>Результаты поиска:</h1>
+
+<form method="get" action="{% url 'search' %}">
+    <input type="text" name="query" placeholder="Введите запрос">
+    <button type="submit">Поиск</button>
+</form>
+
+{% if query %}
+    <p>Вы искали: <strong>{{ query }}</strong></p>
+{% else %}
+    <p>Пока вы ничего не искали</p>
+{% endif %}

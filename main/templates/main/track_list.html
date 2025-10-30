@@ -1,0 +1,12 @@
+<h1>Музыкальные треки</h1>
+<a href="{% url 'track_add' %}">➕ Добавить трек</a>
+<ul>
+    {% for track in tracks %}
+        <li>
+            <a href="{% url 'track_detail' track.pk %}">{{ track.title }}</a>
+            ({{ track.duration }})
+            — <a href="{% url 'track_edit' track.pk %}">Редактировать</a>
+            — <a href="{% url 'track_delete' track.pk %}">Удалить</a>
+        </li>
+    {% endfor %}
+</ul>

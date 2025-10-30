@@ -1,0 +1,12 @@
+{% extends 'main/base.html' %}
+
+{% block content %}
+  {% if age >= 18 %}
+    <p>Доступ разрешён (вам {{ age }} лет)</p>
+      <p>только для гостей</p>>
+      <p>только для admin</p>>
+      <p>ТОЛЬКО для Жени</p>>
+  {% else %}
+    <p>Доступ запрещён</p>
+  {% endif %}
+{% endblock %}

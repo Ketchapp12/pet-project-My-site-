@@ -1,0 +1,15 @@
+<h1>Список игр</h1>
+<ul>
+    {% for game in games %}
+        <li>
+            {{ game.title }} — {{ game.price }} руб
+            <a href="{% url 'edit_game' game.pk %}">✏️ Редактировать</a>
+        </li>
+        <li>
+            {{ game.platform }}
+            <a href="{% url 'edit_game' game.pk %}">✏️ Редактировать</a>
+        </li>
+    {% empty %}
+        <li>Пока нет ни одной игры.</li>
+    {% endfor %}
+</ul>

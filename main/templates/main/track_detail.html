@@ -1,0 +1,5 @@
+<h2>{{ object.title }} — {{ object.artist }}</h2>
+<p><b>Платформа:</b> {{ object.platform }}</p>
+<p><b>Длительность:</b> {{ object.duration }}</p>
+<p><b>Добавлено:</b> {{ object.created_at }}</p>
+<a href="{% url 'track_list'  %}">Назад</a>

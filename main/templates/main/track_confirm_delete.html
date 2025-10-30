@@ -1,0 +1,6 @@
+<h2>Удалить трек "{{ object }}"?</h2>
+<form method="post">
+    {% csrf_token %}
+    <button type="submit">Да, удалить</button>
+</form>
+<a href="{% url 'track_list' %}">Отмена</a>

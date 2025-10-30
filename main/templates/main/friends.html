@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Мои друзья</title>
+</head>
+<body>
+    <ul>
+  {% for friend in friends %}
+    <li>
+      {{ friend.name }}
+      {% if friend.is_best %}
+        (Лучший друг 🌟)
+      {% endif %}
+    </li>
+  {% endfor %}
+</ul>
+
+</body>
+</html>

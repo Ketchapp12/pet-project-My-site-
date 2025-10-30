@@ -1,0 +1,6 @@
+<h2>Редактировать песни</h2>
+<form method="POST">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Сохранить</button>
+</form>

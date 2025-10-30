@@ -1,0 +1,15 @@
+<h1>My lovely song list </h1>
+<ul>
+    {% for mysic in mysics %}
+        <li>
+            {{ mysic.name }} — {{ mysic.duration }}
+            <a href="{% url 'edit_mysic_list' mysic.pk %}">✏️ Редактировать</a>
+        </li>
+        <li>
+            {{ mysic.artist}}
+            <a href="{% url 'edit_mysic_list' mysic.pk %}">✏️ Редактировать</a>
+        </li>
+    {% empty %}
+        <li>Пока нет ни одного трека.</li>
+    {% endfor %}
+</ul>

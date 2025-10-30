@@ -1,0 +1,17 @@
+{% load static %}
+<link rel="stylesheet" href="{% static 'main/styles.css'%}">
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Добавить игру</title>
+</head>
+<body>
+    <h2>Добавить игру</h2>
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+
+        <button type="submit">Сохранить</button>
+    </form>
+</body>
+</html>
